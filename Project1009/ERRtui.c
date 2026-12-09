@@ -11,5 +11,4 @@ int main() {
         sum += 1.0 / i;
     }
     printf("Сумма ряда: %.6f\n", sum);
-    return 0;
 }
